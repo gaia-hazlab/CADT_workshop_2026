@@ -32,11 +32,12 @@ event:
   attendance: Day 1 open to all who register. Days 2 and 3 for about 50 invited participants.
 
 # One of the keys in status_labels.
-status: registration
+status: registration_closed
 status_labels:
   planning: Planning underway
   registration_soon: Day 1 registration opening soon
   registration: Day 1 registration open
+  registration_closed: Day 1 registration closed
   interest: Expressions of interest open
   invitations: Invitations sent
   full: Participation confirmed
@@ -70,13 +71,14 @@ hero:
 
 cta:
   primary:
-    # Day 1 registration page; see docs/REGISTRATION.md.
-    label: Register for Day 1
-    url: register.html
-    new_window: false
-  secondary:
+    # Registration closed. To reopen, point this back at register.html with
+    # label "Register for Day 1"; see docs/REGISTRATION.md.
     label: Read the program
     url: "#program"
+    new_window: false
+  secondary:
+    label: Venue and travel
+    url: "#venue"
 
 nav:
   - {label: About, href: "#about"}

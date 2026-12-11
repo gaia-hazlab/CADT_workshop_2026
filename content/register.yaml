@@ -12,9 +12,9 @@ description: >-
   invitation.
 
 # false: the page shows closed_text instead of the form.
-open: true
+open: false
 closed_text: >-
-  Registration for Day 1 is not open yet. Please check back soon.
+  Registration for Day 1 is closed. Thank you to everyone who registered.
 
 # The Google Form's response address:
 #   https://docs.google.com/forms/d/e/<form id>/formResponse
